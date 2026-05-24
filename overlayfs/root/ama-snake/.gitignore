@@ -1,0 +1,8 @@
+node_modules/
+data/
+downloads/
+*.log
+.env
+.env.local
+.DS_Store
+package-lock.json

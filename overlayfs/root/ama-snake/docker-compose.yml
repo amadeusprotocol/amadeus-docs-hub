@@ -1,0 +1,11 @@
+services:
+  ama-snake:
+    build: .
+    container_name: ama-snake
+    restart: unless-stopped
+    env_file:
+      - .env
+    ports:
+      - "80:80"
+    volumes:
+      - ./data:/app/data

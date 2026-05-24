@@ -1,0 +1,17 @@
+{
+  "name": "ama-snake",
+  "version": "0.1.0",
+  "description": "Pay-per-play Snake on the Amadeus chain. Monthly top-5 prize pool.",
+  "license": "MIT",
+  "main": "src/server.js",
+  "scripts": { "start": "node src/server.js" },
+  "files": ["src","README.md","LICENSE",".env.example","Dockerfile","docker-compose.yml"],
+  "dependencies": {
+    "@amadeus-protocol/sdk": "^1.0.8",
+    "axios": "^1.6.7",
+    "dotenv": "^16.4.5",
+    "express": "^4.18.2",
+    "express-session": "^1.17.3"
+},
+  "engines": { "node": ">=20" }
+}
